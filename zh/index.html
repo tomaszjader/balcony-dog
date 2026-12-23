@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconyDog — 阳台上的狗狗</title>
+  <meta name="description" content="认识金毛寻回犬饼干和德国牧羊犬露娜。滚动页面看短片，听听狗叫声，再安排你们的遛狗时间。">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-dog/zh/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-dog/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-dog/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-dog/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-dog/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-dog/zh/">
+  <meta property="og:title" content="BalconyDog — 阳台上的狗狗">
+  <meta property="og:description" content="两只狗，两条牵引绳，一个网球。谁先听见钥匙响？">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-dog/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../dog.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css?v=1">
+  <script defer src="../app.js?v=1"></script>
+</head>
+<body id="start">
+<a class="skip" href="#psy">跳到正文</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="../dog.svg" width="48" height="42" alt="">Balcony<span>Dog</span></a>
+    <nav id="nav" aria-label="主菜单">
+      <a href="#psy">认识狗狗</a>
+      <a href="#kalkulator">遛狗计划</a>
+      <a href="#pytania">常见问题</a>
+      <a class="mobile-contact" href="#kontakt">联系我们</a>
+    </nav>
+    <a href="#kontakt" class="pill top">联系我们 <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="选择语言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>中文<i></i></summary>
+      <div>
+        <a href="../" lang="pl" hreflang="pl">Polski</a>
+        <a href="../en/" lang="en" hreflang="en">English</a>
+        <a href="../zh/" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="菜单"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="饼干和露娜等着出门">
+    <div class="stage">
+      <div class="scene">
+        <img src="../assets/balkon.jpg" alt="左边是戴蓝色项圈的金毛寻回犬，右边是戴红色项圈的德国牧羊犬。两只狗从阳台矮墙后探出头来。" fetchpriority="high" width="1920" height="1080">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> 八楼的午后</div>
+        <h1>阳台上的<br><em>狗狗</em></h1>
+        <p>饼干叼着球，露娜听见了钥匙声。<br>谁说要出去散步？</p>
+        <div class="actions">
+          <a class="pill" href="#psy">认识狗狗 <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>听一听</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#psy" class="scroll"><svg class="down"><use href="#arrow"/></svg>滚动页面，让画面动起来</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:03</div>
+      </div>
+    </div>
+  </section>
+  <section id="psy" class="wrap duo">
+    <figure>
+      <img src="../assets/duet.jpg" alt="金毛寻回犬饼干嘴里叼着黄色网球，德国牧羊犬露娜坐在右边，盯着球看。" width="800" height="1001" loading="lazy">
+      <figcaption>饼干和露娜</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">小区趣事</div>
+      <h2>谁先听见了<br><em>钥匙声？</em></h2>
+      <p>在八楼，钥匙只要轻轻一响，露娜就会竖起耳朵，饼干则跑去叼球。三秒钟后，两只狗已经在门边坐好了。</p>
+      <p>这回是对门邻居的钥匙。露娜回到了阳台，饼干也跟了回去。为了以防万一，它一直没把球放下。</p>
+      <a class="link" href="#kalkulator">安排散步 <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="walks">
+    <div class="wrap">
+      <div class="kicker">遛狗时间计算器与计时器</div>
+      <h2>散步要花<em>多长时间？</em></h2>
+      <p>设置每天散步的次数、每次时长和天数，算算你们能一起走多久。出门时就可以启动计时器。</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="count">每天散步次数 <output for="count">2</output></label>
+          <input type="range" id="count" min="1" max="8" value="2">
+          <label for="minutes">每次散步时长 <output for="minutes">30 分钟</output></label>
+          <input type="range" id="minutes" min="1" max="90" value="30">
+          <label for="days">天数 <output for="days">7</output></label>
+          <input type="range" id="days" min="1" max="30" value="7">
+          <small>这只是一个示例计划。更改每次散步的时长会重置计时器。</small>
+          <button type="reset">恢复默认值</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>散步总时长</h3>
+          <strong id="total">7 小时</strong>
+          <div class="split">每天休息 <b id="daily">1 小时</b></div>
+          <div class="split">散步总次数 <b id="amount">14</b></div>
+        </div>
+        <div class="timer" hidden>
+          <div class="clock"><span>本次散步剩余时间</span><b role="timer" id="clock">30:00</b></div>
+          <div class="track"><progress value="0" max="1" aria-label="散步进度"></progress><span id="notice" role="status"></span></div>
+          <button type="button" class="pill" id="play">开始散步</button>
+          <button type="button" id="restart">重新计时</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">邻居们的提问</div>
+      <h2>这是谁的<em>网球？</em></h2>
+      <details open><summary>哪只是饼干？</summary>
+        <p>左边戴蓝色项圈的是金毛寻回犬饼干。右边戴红色项圈的是德国牧羊犬露娜。球是它们俩的，虽然饼干可能有不同意见。</p></details>
+      <details><summary>它们真的住在这里吗？</summary>
+        <p>饼干和露娜是虚构的邻居。图片、短片和声音均由 Higgsfield 生成。</p></details>
+      <details><summary>怎么听露娜叫？</summary>
+        <p>点击页面上方的“听一听”就能播放有声短片。上下滚动页面时，画面会静音倒放或正放。开启减少动态效果后，短片只会在你点击时播放。</p></details>
+      <details><summary>计时器怎么用？</summary>
+        <p>设置散步时长并点击“开始散步”。倒计时可以暂停和继续。时间到了，页面上会显示提示。计时器不使用 GPS。</p></details>
+    </div>
+    <figure><img src="../assets/smycze.jpg" alt="阳台长椅上放着蓝色和红色的牵引绳，中间是黄色网球，旁边开着红色天竺葵。" width="720" height="901" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">联系我们</div>
+        <h2>写信给<br><em>两只狗狗</em></h2>
+        <p>饼干和露娜下次去哪里散步好呢？写信给网站作者，推荐一条你喜欢的路线吧。</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">姓名</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="怎么称呼你？">
+        <label for="message">留言</label><textarea id="message" rows="4" required maxlength="1000" placeholder="亲爱的饼干和露娜……"></textarea>
+        <div class="actions"><button type="submit" class="pill">打开邮箱 <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">复制留言</button></div>
+        <small role="status">请在邮件应用中确认内容并自行发送。</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="../dog.svg" alt="" width="44" height="40">Balcony<span>Dog</span></a>
+  <a href="https://tomaszjader.github.io/balcony-rat/zh/">BalconyRat ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-capybara/zh/">BalconyCapybara ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-cat/zh/">BalconyCat ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-pig/zh/">BalconyPig ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-cow/zh/">去 BalconyCow 认识哞哞 ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-farm/zh/">逛逛 BalconyFarm ↗</a>
+  <a href="#start">回到顶部 ↑</a>
+</footer>
+</body>
+</html>

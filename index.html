@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BalconyDog — Psy na balkonie</title>
+  <meta name="description" content="Poznaj Biszkopta i Lunę. Golden retriever i owczarek niemiecki czekają na spacer. Przewiń film, posłuchaj szczekania i zaplanuj wspólne wyjścia.">
+  <meta name="theme-color" content="#fffdf7">
+  <link rel="canonical" href="https://tomaszjader.github.io/balcony-dog/">
+  <link rel="alternate" hreflang="pl" href="https://tomaszjader.github.io/balcony-dog/">
+  <link rel="alternate" hreflang="en" href="https://tomaszjader.github.io/balcony-dog/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tomaszjader.github.io/balcony-dog/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://tomaszjader.github.io/balcony-dog/">
+  <meta property="og:url" content="https://tomaszjader.github.io/balcony-dog/">
+  <meta property="og:title" content="BalconyDog — Psy na balkonie">
+  <meta property="og:description" content="Dwa psy, dwie smycze i jedna piłka. Kto pierwszy usłyszy klucze?">
+  <meta property="og:image" content="https://tomaszjader.github.io/balcony-dog/assets/balkon.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="dog.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=1">
+  <script defer src="app.js?v=1"></script>
+</head>
+<body id="start">
+<a class="skip" href="#psy">Przejdź do treści</a>
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="sound" viewBox="0 0 24 24"><path d="M3 10v4m4-8v12m5-15v18m5-15v12m4-8v4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><path d="M2 17h20M6 21h12M6 17a6 6 0 0 1 12 0M12 3v4M3 7l3 3m15-3-3 3M1 13l2 1m20-1-2 1"/></symbol>
+</svg>
+<header>
+  <div class="bar">
+    <a class="brand" href="#start"><img src="dog.svg" width="48" height="42" alt="">Balcony<span>Dog</span></a>
+    <nav id="nav" aria-label="Menu główne">
+      <a href="#psy">Poznaj psy</a>
+      <a href="#kalkulator">Spacery</a>
+      <a href="#pytania">Pytania</a>
+      <a class="mobile-contact" href="#kontakt">Kontakt</a>
+    </nav>
+    <a href="#kontakt" class="pill top">Kontakt <svg class="up"><use href="#arrow"/></svg></a>
+    <details class="language">
+      <summary aria-label="Wybierz język"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>PL<i></i></summary>
+      <div>
+        <a href="./" lang="pl" hreflang="pl" aria-current="page">Polski</a>
+        <a href="./en/" lang="en" hreflang="en">English</a>
+        <a href="./zh/" lang="zh-Hans" hreflang="zh-Hans">简体中文</a>
+      </div>
+    </details>
+    <button class="toggle" hidden aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section class="reel" aria-label="Biszkopt i Luna czekają na spacer">
+    <div class="stage">
+      <div class="scene">
+        <img src="assets/balkon.jpg" alt="Po lewej golden retriever w niebieskiej obroży, po prawej owczarek niemiecki w czerwonej. Oba psy wyglądają zza murku balkonu." fetchpriority="high" width="1920" height="1080">
+        <video playsinline preload="none" muted aria-hidden="true"></video>
+      </div>
+      <div class="intro">
+        <div class="kicker"><svg><use href="#sun"/></svg> Popołudnie na ósmym piętrze</div>
+        <h1>Psy na<br><em>balkonie.</em></h1>
+        <p>Biszkopt ma piłkę. Luna słyszy klucze.<br>Ktoś powiedział „spacer”?</p>
+        <div class="actions">
+          <a class="pill" href="#psy">Poznaj psy <svg class="down"><use href="#arrow"/></svg></a>
+          <button id="listen" hidden><span><svg><use href="#sound"/></svg></span><b>Posłuchaj</b></button>
+        </div>
+        <span id="sound-status" role="status"></span>
+      </div>
+      <div class="strip" hidden>
+        <a href="#psy" class="scroll"><svg class="down"><use href="#arrow"/></svg>Przewiń, żeby ożywić scenę</a>
+        <div class="meter" aria-hidden="true"><span id="time">0:00</span><i></i>0:03</div>
+      </div>
+    </div>
+  </section>
+  <section id="psy" class="wrap duo">
+    <figure>
+      <img src="assets/duet.jpg" alt="Biszkopt, golden retriever, trzyma żółtą piłkę w pysku. Po jego prawej stronie siedzi Luna, owczarek niemiecki, i zerka na piłkę." width="800" height="1001" loading="lazy">
+      <figcaption>Biszkopt i Luna</figcaption>
+    </figure>
+    <div>
+      <div class="kicker">Z życia osiedla</div>
+      <h2>Kto usłyszał<br><em>klucze?</em></h2>
+      <p>Na ósmym piętrze wystarczy jeden brzęk. Luna stawia uszy, a Biszkopt biegnie po piłkę. Po trzech sekundach oboje siedzą przy drzwiach.</p>
+      <p>Tym razem to sąsiad z naprzeciwka. Luna wraca na balkon. Biszkopt też, ale na wszelki wypadek nie wypuszcza piłki z pyska.</p>
+      <a class="link" href="#kalkulator">Zaplanuj spacer <svg class="down"><use href="#arrow"/></svg></a>
+    </div>
+  </section>
+  <section id="kalkulator" class="walks">
+    <div class="wrap">
+      <div class="kicker">Kalkulator spacerów i minutnik</div>
+      <h2>Ile czasu <em>na spacery?</em></h2>
+      <p>Ustaw liczbę spacerów, czas jednego wyjścia i liczbę dni. Zobacz, ile czasu spędzicie razem, a przed wyjściem włącz minutnik.</p>
+      <form class="calc">
+        <div class="controls">
+          <label for="count">Spacery dziennie <output for="count">2</output></label>
+          <input type="range" id="count" min="1" max="8" value="2">
+          <label for="minutes">Jeden spacer <output for="minutes">30 min</output></label>
+          <input type="range" id="minutes" min="1" max="90" value="30">
+          <label for="days">Liczba dni <output for="days">7</output></label>
+          <input type="range" id="days" min="1" max="30" value="7">
+          <small>To przykładowy plan. Zmiana długości spaceru resetuje minutnik.</small>
+          <button type="reset">Przywróć ustawienia</button>
+        </div>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h3>Łączny czas spacerów</h3>
+          <strong id="total">7 godz.</strong>
+          <div class="split">Dziennie <b id="daily">1 godz.</b></div>
+          <div class="split">Liczba spacerów <b id="amount">14</b></div>
+        </div>
+        <div class="timer" hidden>
+          <div class="clock"><span>Do końca spaceru</span><b role="timer" id="clock">30:00</b></div>
+          <div class="track"><progress value="0" max="1" aria-label="Postęp spaceru"></progress><span id="notice" role="status"></span></div>
+          <button type="button" class="pill" id="play">Ruszamy!</button>
+          <button type="button" id="restart">Od nowa</button>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section class="wrap duo faq" id="pytania">
+    <div>
+      <div class="kicker">Pytania sąsiadów</div>
+      <h2>A czyja to <em>piłka?</em></h2>
+      <details open><summary>Który pies to Biszkopt?</summary>
+        <p>Po lewej siedzi Biszkopt, golden retriever w niebieskiej obroży. Po prawej jest Luna, owczarek niemiecki w czerwonej obroży. Piłka jest wspólna, choć Biszkopt ma na ten temat własne zdanie.</p></details>
+      <details><summary>Czy te psy naprawdę tu mieszkają?</summary>
+        <p>Biszkopt i Luna są bohaterami wymyślonej historii. Obrazy, film i dźwięk powstały w Higgsfieldzie.</p></details>
+      <details><summary>Jak usłyszeć szczekanie Luny?</summary>
+        <p>Wybierz „Posłuchaj” na górze strony. Film zagra z dźwiękiem. Przy przewijaniu w górę i w dół obraz przesuwa się bez dźwięku. W trybie ograniczonego ruchu film włączasz samodzielnie.</p></details>
+      <details><summary>Jak działa minutnik?</summary>
+        <p>Ustaw długość spaceru i wybierz „Ruszamy!”. Możesz zatrzymać odliczanie i je wznowić. Gdy czas minie, zobaczysz komunikat na stronie. Minutnik nie korzysta z GPS.</p></details>
+    </div>
+    <figure><img src="assets/smycze.jpg" alt="Dwie smycze, niebieska i czerwona, oraz żółta piłka tenisowa na balkonowej ławce obok pelargonii." width="720" height="901" loading="lazy"></figure>
+  </section>
+  <section id="kontakt">
+    <div class="wrap duo">
+      <div><div class="kicker">Kontakt</div>
+        <h2>List do<br><em>psiego duetu.</em></h2>
+        <p>Dokąd zabrać Biszkopta i Lunę na kolejny spacer? Napisz do autora strony i podpowiedz im trasę.</p>
+        <a class="link" href="mailto:tomasz.jader@gmail.com">tomasz.jader@gmail.com <svg class="up"><use href="#arrow"/></svg></a>
+      </div>
+      <form id="letter" hidden>
+        <label for="name">Imię</label><input id="name" autocomplete="given-name" required maxlength="60" placeholder="Jak masz na imię?">
+        <label for="message">Wiadomość</label><textarea id="message" rows="4" required maxlength="1000" placeholder="Drogi Biszkopcie, droga Luno…"></textarea>
+        <div class="actions"><button type="submit" class="pill">Otwórz pocztę <svg class="up"><use href="#arrow"/></svg></button>
+        <button id="copy" type="button">Kopiuj treść</button></div>
+        <small role="status">Wiadomość wyślesz samodzielnie w swojej aplikacji pocztowej.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a class="brand" href="#start"><img src="dog.svg" alt="" width="44" height="40">Balcony<span>Dog</span></a>
+  <a href="https://tomaszjader.github.io/balcony-rat/">BalconyRat ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-capybara/">BalconyCapybara ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-cat/">BalconyCat ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-pig/">BalconyPig ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-cow/">Poznaj Mućkę w BalconyCow ↗</a>
+  <a href="https://tomaszjader.github.io/balcony-farm/">Zajrzyj do BalconyFarm ↗</a>
+  <a href="#start">Na górę ↑</a>
+</footer>
+</body>
+</html>
